@@ -1,3 +1,11 @@
+---
+name: Agent Task
+about: Assign work to an AI agent
+title: "[Agent] "
+labels: []
+assignees: ""
+---
+
 ## Goal
 (What is the outcome?)
 
